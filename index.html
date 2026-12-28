@@ -198,8 +198,8 @@ h2.sec::after{content:"";flex:1;height:1px;background:var(--rule)}
   .timeline .entry-cos{display:block;margin-top:1mm;font-size:6.9pt;line-height:1.45;color:var(--soft)}
   .timeline .entry-cos .tag{display:inline;padding:0;border:0;background:none;font:inherit;color:inherit}
   .timeline .entry-cos .tag:not(:last-child)::after{content:" · "}
-  .timeline .entry li{font-size:8.3pt;line-height:1.42}
-  .timeline .entry-note{font-size:8.1pt}
+  .timeline .entry li{font-size:8.6pt;line-height:1.5;margin-bottom:1.6px}
+  .timeline .entry-note{font-size:8.3pt}
 }
 /* pengalaman dalam kotak */
 .timeline .entry{border:1px solid var(--rule);border-top:2px solid var(--teal);border-radius:3px;background:var(--wash)}
@@ -298,7 +298,8 @@ h2.sec::after{content:"";flex:1;height:1px;background:var(--rule)}
   html{background:linear-gradient(90deg,#0f1b2d calc(var(--side-w) * var(--scale)),#fff 0)}
   body{background:transparent}
   .toolbar,.gate-overlay,.log-overlay,.pdf-overlay{display:none !important}
-  .sheet{width:calc(210mm / var(--scale));zoom:var(--scale);margin:0;box-shadow:none}
+  /* tinggi satu halaman penuh supaya sidebar dan latar tidak berhenti sebelum tepi bawah */
+  .sheet{width:calc(210mm / var(--scale));min-height:calc(296.5mm / var(--scale));zoom:var(--scale);margin:0;box-shadow:none}
   /* latar sidebar digambar di sheet agar tersambung di semua halaman */
   .sheet{background:transparent}
   .side{background:url(batik-naga.svg) 0 0/440px no-repeat transparent}
