@@ -185,11 +185,12 @@ h2.sec::after{content:"";flex:1;height:1px;background:var(--rule)}
   h2.sec{margin-bottom:2.4mm}
   .ach li{padding:1.6mm 0}
   .entry li{line-height:1.42}
-  /* pengalaman: 6 kotak dalam grid 2 kolom x 3 baris */
+  /* pengalaman: kotak dalam grid 2 kolom; kotak terakhir selebar penuh bila jumlahnya ganjil */
   .timeline{padding-left:0;display:grid;grid-template-columns:1fr 1fr;gap:2.4mm}
   .timeline::before{display:none}
   .entry::before{display:none}
   .tl-grid{display:contents}
+  .tl-grid .entry:last-child:nth-child(even){grid-column:1/-1}
   .timeline .entry{padding:2.2mm 3mm;margin:0}
   .timeline .entry-when{margin-bottom:.4mm}
   .timeline .entry-title{font-size:9.2pt}
@@ -478,21 +479,6 @@ h2.sec::after{content:"";flex:1;height:1px;background:var(--rule)}
             <li>Supported users across departments on ERP workflows and data corrections, keeping daily transactions running.</li>
             <li>Tested and deployed fixes and enhancements to the legacy Odoo ERP before release.</li>
             <li>Acted as escalation point for end-user issues and coordinated patches and infrastructure upgrades with development teams.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-when">Jun 2024 &ndash; Nov 2024</div>
-        <div>
-          <div class="entry-title">Founder</div>
-          <div class="entry-org">PT Nusa Garda Teknologi</div>
-          <div class="entry-note">Independent technology company providing Odoo ERP implementation services.</div>
-          <ul>
-            <li>Founded and ran the company as a single-owner PT (PT Perorangan), handling all client work directly.</li>
-            <li>Implemented Odoo ERP for 3 client companies.</li>
-            <li>Handled the full implementation cycle &mdash; requirement gathering, configuration, customization, data migration, and user training.</li>
-            <li>Provided post go-live support and maintenance for client systems.</li>
           </ul>
         </div>
       </div>
